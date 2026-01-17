@@ -1,0 +1,10 @@
+| Date     | Product | Category    | Region | Quantity | Revenue |
+| -------- | ------- | ----------- | ------ | -------- | ------- |
+| 05-01-24 | Laptop  | Electronics | North  | 2        | 110000  |
+| 10-01-24 | Mobile  | Electronics | South  | 3        | 60000   |
+| 15-02-24 | Chair   | Furniture   | West   | 5        | 22500   |
+| 18-02-24 | Table   | Furniture   | East   | 2        | 24000   |
+| 02-03-24 | Laptop  | Electronics | North  | 1        | 55000   |
+| 08-03-24 | Mobile  | Electronics | South  | 2        | 40000   |
+| 20-03-24 | Chair   | Furniture   | West   | 4        | 18000   |
+| 05-04-24 | Table   | Furniture   | East   | 3        | 36000   |
